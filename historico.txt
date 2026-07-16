@@ -1,0 +1,10 @@
+from datetime import datetime
+
+with open("historico.txt", "a", encoding="utf-8") as historico:
+    historico.write(
+        f"Data: {datetime.now()}\n"
+        f"Usuário: {nome}\n"
+        f"Prompt: {prompt}\n"
+        f"Arquivo: {arquivo_saida}\n"
+        + "-" * 50 + "\n"
+    ) 
